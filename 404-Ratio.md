@@ -1,7 +1,7 @@
 <p>This is defined as the percentage of 404s in a customer’s call attempts. For example, if the customer made 100 attempts and 5 of them resulted in a SIP code of 404 then their 404 Ratio is 5%.  We encounter 2 common reasons for high 404s. </p>
 
-Call centers that manage their data poorly.
-Scammers that are brute-force dialing.
+1. Call centers that manage their data poorly.
+1. Scammers that are brute-force dialing.
 
 <p>Now, a call center that manages their data poorly is not necessarily doing anything illegal. It just means there is an opportunity to improve. We’ve encountered no shortage of call centers that were perfectly legitimate businesses. They just needed some help managing their data more effectively. This can be an opportunity to help your customer assist your customer and improve performance for both you and them.</p>
 
