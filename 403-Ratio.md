@@ -1,0 +1,3 @@
+<p>403 / Forbidden is normally used to indicate the source of the attempt is not authenticated. For example, if you tried to send an attempt to a carrier but your IP was not configured on their end you would receive a 403 back. In this context you get 100% 403s (not authenticated) or 0% 403s (authenticated). In the past year some carriers have started using 403s as an ANI filter instead so now it is becoming common to see a small percentage of 403s in your return codes. </p>
+
+<p>As a general rule, any time 403s at the account level go above 3% then we will use the ANI-level query to determine which ANIs are getting the 403s and then investigate those.</p>
