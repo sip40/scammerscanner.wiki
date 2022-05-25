@@ -4,4 +4,4 @@ That said, don’t take this dataset as gospel. The FTC states plainly that thes
 
 Keep in mind that spoofing is still a thing. Don’t declare a customer guilty over the odd match. Consistent matches; however, warrant your attention.
 
-This data feed is also available via [CSV download](https://www.ftc.gov/policy-notices/open-government/data-sets/do-not-call-data). We have built this feature into our open [source project](https://github.com/sip40/scammerscanner).
+This data feed is also available via [CSV download](https://www.ftc.gov/policy-notices/open-government/data-sets/do-not-call-data).
